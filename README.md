@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/plain-serif?ref=github)
 
-![Plain Serif template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c87-1291-72ee-8600-8c21f42939f7/1796851172034.webp)
+![Plain Serif](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c87-1291-72ee-8600-8c21f42939f7/1796851172034.webp)
 
 [Download the sample PDF](plain-serif.pdf)
 
