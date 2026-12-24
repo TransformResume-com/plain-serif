@@ -10,6 +10,14 @@
 
 A plain one-column resume for researchers, analysts and other experienced professionals. The name, title and contact line start at the left margin, with a thin rule under them. Section titles are set in a classic serif over a clean sans-serif body, with employer and place on one line and role and dates on the next, then bullet points. Skills sit in three columns. Fits one A4 page and works without a photo.
 
+## Who this is for
+
+A plain one-column resume for researchers, analysts and other experienced professionals.
+
+## Keywords
+
+Plain Serif resume template, Plain Serif resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
